@@ -16,6 +16,7 @@ use x509cert
 use x509path
 use x509verify
 use x509err
+use x509ext
 
 fn limits() -> AsnLimits
     asn1read.default_limits()

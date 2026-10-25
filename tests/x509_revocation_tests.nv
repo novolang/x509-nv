@@ -18,6 +18,9 @@ use asn1oid
 use x509crl
 use x509csr
 use x509err
+use x509cert
+use x509name
+use x509verify
 
 fn limits() -> AsnLimits
     asn1read.default_limits()

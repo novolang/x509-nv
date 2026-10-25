@@ -58,6 +58,7 @@ use x509cert
 use x509ext
 use x509name
 use x509verify
+use x509err
 
 // The chain length `strict()` bounds a path at.
 //

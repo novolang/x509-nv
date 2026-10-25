@@ -51,6 +51,7 @@ use asn1oid
 use x509cert
 use x509crl
 use x509csr
+use x509err
 
 // What a verifier answers about one signature.
 //
