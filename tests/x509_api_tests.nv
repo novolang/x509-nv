@@ -33,7 +33,6 @@ use std.test
 use std.bytes
 use asn1read
 use asn1err
-use asn1pkix
 use asn1oid
 use civil
 use x509cert

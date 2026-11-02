@@ -3,13 +3,13 @@
 [asn1-nv]
 source = "registry"
 url = "https://registry.novo-lang.org"
-req = "^0.1.0"
-version = "0.1.0"
-hash = "e3bafeef601ad29d61c921a26ed0952fd25e6115d7ac497190e0860d822b6c77"
+req = "^0.1.1"
+version = "0.1.1"
+hash = "b3950b3953ce301e245736e2504240099570015a1fd765a3c4e3adb6a66e423b"
 
 [calendar-nv]
 source = "registry"
 url = "https://registry.novo-lang.org"
-req = "^0.2.0"
+req = "^0.2.0,^0.2.1"
 version = "0.2.1"
 hash = "c81b54f47ee0efd44548a81c1427880e4a001e3133333b268b8d331ccd480e42"
