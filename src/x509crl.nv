@@ -288,14 +288,6 @@ fn crl_at(src: Bytes, off: Int, limits: AsnLimits) -> Result<X509Crl, X509Error>
         signature: not_der(asn1univ.bit_string_at(src, outer[2].off, limits))!,
         tbs: tbs })
 
-// Whether two byte strings hold the same bytes.
-//
-// Compared as hexadecimal for the reason `asn1pkix.names_encode_equal`
-// gives: `Bytes` is a buffer and a hand-written loop is a place for an
-// off-by-one to hide.
-fn same_bytes(a: Bytes, b: Bytes) -> Bool []
-    bytes.to_hex(a) == bytes.to_hex(b)
-
 // Whether `v` is exactly one DER value, with nothing after it.
 //
 // An extension value is a detached copy of the octet string's content,
@@ -421,7 +413,7 @@ pub fn is_revoked_by(crl_src: Bytes, l: X509Crl, cert_src: Bytes, c: X509Cert) -
 // asking whether it is revoked and then looking again.
 pub fn entry_for(l: X509Crl, serial: Bytes) -> ?X509RevokedCert []
     for e in l.entries
-        if same_bytes(e.serial, serial)
+        if e.serial == serial
             return Some(e)
     None
 

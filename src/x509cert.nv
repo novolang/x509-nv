@@ -214,7 +214,7 @@ fn implicit_bit_string(src: Bytes, off: Int, number: Int, field: Str,
 fn same_parameters(a: ?Bytes, b: ?Bytes) -> Bool []
     if let Some(x) = a
         if let Some(y) = b
-            return bytes.to_hex(x) == bytes.to_hex(y)
+            return x == y
         return false
     b == None
 
